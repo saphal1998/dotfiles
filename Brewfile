@@ -6,6 +6,7 @@ cask 'hammerspoon'
 cask 'iina'
 cask 'ledger-wallet'
 cask 'orbstack'
+cask 'calibre'
 
 # Installing cosmetics
 cask 'font-hack-nerd-font'
@@ -14,7 +15,6 @@ cask 'font-hack-nerd-font'
 brew 'ffmpeg'
 brew 'mole' #  tap = tw93/tap
 brew 'tailscale'
-brew 'yt-dlp'
 brew 'unar'
 
 # Installing devtools
@@ -60,4 +60,3 @@ brew 'nvim'
 
 ## Containers
 brew 'podman'
-
