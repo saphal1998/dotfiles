@@ -2,11 +2,13 @@ tap 'tw93/tap'
 
 # Installing casks
 cask 'adguard'
+cask 'codex'
 cask 'hammerspoon'
+cask 'helium-browser'
 cask 'iina'
 cask 'ledger-wallet'
 cask 'orbstack'
-cask 'calibre'
+cask 'whatsapp'
 
 # Installing cosmetics
 cask 'font-hack-nerd-font'
@@ -16,6 +18,8 @@ brew 'ffmpeg'
 brew 'mole' #  tap = tw93/tap
 brew 'tailscale'
 brew 'unar'
+brew 'aria2'
+brew 'herdr'
 
 # Installing devtools
 brew 'ast-grep'
@@ -24,7 +28,6 @@ brew 'direnv'
 brew 'httpd'
 brew 'jq'
 brew 'just'
-brew 'llvm'
 brew 'nmap'
 brew 'openssl'
 brew 'parallel'
@@ -33,9 +36,8 @@ brew 'ripgrep'
 brew 'sqlite3'
 brew 'starship'
 brew 'stow'
-brew 'tldr'
 brew 'tmux'
-brew 'tree-sitter-cli'
+brew 'yt-dlp'
 brew 'zsh'
 brew 'zsh-autosuggestions'
 brew 'zsh-completions'
@@ -44,9 +46,21 @@ brew 'zsh-vi-mode'
 
 # Installing programming languages and specific tooling
 
-## LUA
+## C and C++
+brew 'llvm'
+brew 'clang-format'
+brew 'cmake'
+brew 'conan'
+
+## Go
+brew 'go'
+brew 'gopls'
+
+## Lua
 brew 'lua'
+brew 'lua-language-server'
 brew 'luarocks'
+brew 'stylua'
 
 ## Python
 brew 'uv'
@@ -57,6 +71,8 @@ brew 'pnpm'
 
 ## Editor
 brew 'nvim'
+brew 'efm-langserver'
+brew 'tree-sitter-cli'
 
 ## Containers
 brew 'podman'
