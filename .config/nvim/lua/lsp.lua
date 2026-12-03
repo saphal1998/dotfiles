@@ -1,14 +1,14 @@
-local brew_tool = require("homebrew")
+local resolve_executable = require("executable")
 
 local function setup_lsp()
     vim.lsp.config("gopls", {
-        cmd = { brew_tool("gopls") },
+        cmd = { resolve_executable("gopls") },
         filetypes = { "go", "gomod", "gowork" },
         root_markers = { "go.work", "go.mod", ".git" },
     })
 
     vim.lsp.config("clangd", {
-        cmd = { brew_tool("llvm", "clangd"), "--clang-tidy" },
+        cmd = { resolve_executable("llvm", "clangd"), "--clang-tidy" },
         filetypes = { "c", "cpp" },
         root_markers = {
             "compile_commands.json",
@@ -18,7 +18,7 @@ local function setup_lsp()
     })
 
     vim.lsp.config("lua_ls", {
-        cmd = { brew_tool("lua-language-server") },
+        cmd = { resolve_executable("lua-language-server") },
         filetypes = { "lua" },
         root_markers = {
             ".luarc.json",

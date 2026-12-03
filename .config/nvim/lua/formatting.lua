@@ -1,23 +1,23 @@
-local brew_tool = require("homebrew")
+local resolve_executable = require("executable")
 
 local function setup_formatting()
     local gofmt = {
-        formatCommand = vim.fn.shellescape(brew_tool("go", "gofmt")),
+        formatCommand = vim.fn.shellescape(resolve_executable("go", "gofmt")),
         formatStdin = true,
     }
 
     local clang_format = {
-        formatCommand = vim.fn.shellescape(brew_tool("clang-format")) .. ' --assume-filename="${INPUT}"',
+        formatCommand = vim.fn.shellescape(resolve_executable("clang-format")) .. ' --assume-filename="${INPUT}"',
         formatStdin = true,
     }
 
     local stylua = {
-        formatCommand = vim.fn.shellescape(brew_tool("stylua")) .. ' --stdin-filepath "${INPUT}" -',
+        formatCommand = vim.fn.shellescape(resolve_executable("stylua")) .. ' --stdin-filepath "${INPUT}" -',
         formatStdin = true,
     }
 
     vim.lsp.config("efm", {
-        cmd = { brew_tool("efm-langserver") },
+        cmd = { resolve_executable("efm-langserver") },
         filetypes = { "go", "c", "cpp", "lua" },
         root_markers = {
             "go.work",
