@@ -9,6 +9,7 @@ cask 'iina'
 cask 'ledger-wallet'
 cask 'orbstack'
 cask 'whatsapp'
+cask 'rex-app'
 
 # Installing cosmetics
 cask 'font-hack-nerd-font'
