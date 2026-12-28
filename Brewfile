@@ -1,15 +1,16 @@
 tap 'tw93/tap'
+tap 'anomalyco/tap'
 
 # Installing casks
 cask 'adguard'
+cask 'antigravity-cli'
 cask 'codex'
+cask 't3-code-cli'
 cask 'hammerspoon'
-cask 'helium-browser'
 cask 'iina'
 cask 'ledger-wallet'
 cask 'orbstack'
 cask 'whatsapp'
-cask 'rex-app'
 
 # Installing cosmetics
 cask 'font-hack-nerd-font'
@@ -20,7 +21,6 @@ brew 'mole' #  tap = tw93/tap
 brew 'tailscale'
 brew 'unar'
 brew 'aria2'
-brew 'herdr'
 
 # Installing devtools
 brew 'ast-grep'

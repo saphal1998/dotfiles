@@ -9,8 +9,11 @@ end
 
 return function(formula, executable)
     executable = executable or formula
-    if not prefix then
-        return executable
+    if prefix then
+        local candidate = vim.fs.joinpath(prefix, "opt", formula, "bin", executable)
+        if vim.fn.executable(candidate) == 1 then
+            return candidate
+        end
     end
-    return vim.fs.joinpath(prefix, "opt", formula, "bin", executable)
+    return executable
 end
