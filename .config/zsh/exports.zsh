@@ -1,18 +1,16 @@
 # Adding a dotfiles directory to the path so that we can source files from there
 export DOTFILES_REPO_PATH="$HOME/dotfiles"
 
-# Adding local bin to path
-export PATH=/usr/local/bin:$PATH
-export PATH=$HOME/.local/bin:$PATH
+# Deduplicate PATH entries across login/interactive shells
+typeset -U path PATH
 
-if [[ $(command -v brew) != "" ]]; then
-  # Adding homebrew bin to Path
-  export PATH=$HOMEBREW_PREFIX/bin:$PATH
-  export PATH=$HOMEBREW_PREFIX/opt:$PATH
-
-  # Adding sbin homebrew to Path
-  export PATH=$HOMEBREW_PREFIX/sbin:$PATH
+# Ensure Homebrew, user local, and /usr/local bin directories are on PATH
+if [[ -n "$HOMEBREW_PREFIX" ]]; then
+  path=("$HOMEBREW_PREFIX/bin" "$HOMEBREW_PREFIX/sbin" $path)
+elif [[ -d /opt/homebrew/bin ]]; then
+  path=(/opt/homebrew/bin /opt/homebrew/sbin $path)
 fi
+path=("$HOME/.local/bin" /usr/local/bin $path)
 
 # nvm
 export NVM_DIR="$HOME/.nvm"
@@ -24,7 +22,7 @@ fi
 export TERMINFO_DIRS=$TERMINFO_DIRS:$HOME/.local/share/terminfo
 
 #Adding Scripts
-export PATH="$PATH:$HOME/dotfiles/scripts"
+path+=("$HOME/dotfiles/scripts")
 
 # Adding Android SDK (https://www.revelo.com/blog/how-to-build-an-android-development-environment-without-android-studio)
 # export ANDROID_SDK_ROOT="$HOME/Development/Android/sdk"

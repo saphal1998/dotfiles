@@ -3,6 +3,3 @@ Brewfile.lock.json
 .tmux/plugins/*
 **/*lock.json
 .pi/
-.config/containers/podman-connections.json
-.config/containers/podman-connections.json.lock
-.config/containers/podman/machine/

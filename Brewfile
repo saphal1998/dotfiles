@@ -1,5 +1,4 @@
 tap 'tw93/tap'
-tap 'anomalyco/tap'
 
 # Installing casks
 cask 'adguard'
@@ -9,7 +8,6 @@ cask 't3-code-cli'
 cask 'hammerspoon'
 cask 'iina'
 cask 'ledger-wallet'
-cask 'orbstack'
 cask 'whatsapp'
 
 # Installing cosmetics
@@ -26,7 +24,8 @@ brew 'aria2'
 brew 'ast-grep'
 brew 'coreutils'
 brew 'direnv'
-brew 'httpd'
+brew 'fzf'
+brew 'git'
 brew 'jq'
 brew 'just'
 brew 'nmap'
@@ -67,6 +66,7 @@ brew 'stylua'
 brew 'uv'
 
 ## NodeJS
+brew 'node'
 brew 'nvm'
 brew 'pnpm'
 
@@ -74,6 +74,3 @@ brew 'pnpm'
 brew 'nvim'
 brew 'efm-langserver'
 brew 'tree-sitter-cli'
-
-## Containers
-brew 'podman'

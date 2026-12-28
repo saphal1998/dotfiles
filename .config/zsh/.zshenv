@@ -15,5 +15,3 @@ if [[ -d /usr/share/zsh/5.9/functions ]]; then
   fpath=(/usr/share/zsh/5.9/functions ${fpath:#/usr/share/zsh/5.9/functions})
 fi
 
-# Rex
-export PATH="$HOME/Library/Application Support/com.superlogical.rex/RexServer/Versions/Current/Rex Server.app/Contents/MacOS:$PATH"
